@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+type: software
+title: "SWS Risk Gate: Risk-Aware Dynamic Ensemble Forecasting"
+version: 0.1.0
+authors:
+  - family-names: Ahmad
+    given-names: Hussein Ahmad
+  - family-names: Mortazavi
+    given-names: Seyyed Kasra
+  - family-names: Benarbia
+    given-names: Taha
+  - family-names: Al Machot
+    given-names: Fadi
+  - family-names: Kyamakya
+    given-names: Kyandoghere

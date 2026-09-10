@@ -1,0 +1,5 @@
+dataset,mean_shift,mae_improvement_percent,peak_error_change_percent,distress_rate_percent
+ETTm1,3sigma,2.13,0.00,5.4
+ETTm1,5sigma,1.95,0.00,8.9
+Exchange,3sigma,1.89,0.00,8.0
+Exchange,5sigma,1.16,0.00,15.0

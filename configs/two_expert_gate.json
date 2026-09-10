@@ -1,0 +1,10 @@
+{
+  "experts": ["PatchTST", "DLinear"],
+  "alpha": 0.3,
+  "beta": 5.0,
+  "distress_percentile": 95,
+  "feedback_step": 0,
+  "forecast_horizon": 96,
+  "datasets": ["ETTm1", "Exchange"],
+  "drift_scenarios": ["mean_shift_3sigma", "mean_shift_5sigma"]
+}

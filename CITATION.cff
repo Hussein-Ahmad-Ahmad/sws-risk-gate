@@ -1,6 +1,7 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite it using the metadata below."
+message: "If you use this software, please cite the paper in preferred-citation below."
 type: software
+license: MIT
 title: "SWS Risk Gate: Risk-Aware Dynamic Ensemble Forecasting"
 version: 0.1.0
 authors:
@@ -14,3 +15,24 @@ authors:
     given-names: Fadi
   - family-names: Kyamakya
     given-names: Kyandoghere
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Ahmad
+      given-names: Hussein Ahmad
+    - family-names: Mortazavi
+      given-names: Seyyed Kasra
+    - family-names: Benarbia
+      given-names: Taha
+    - family-names: Al Machot
+      given-names: Fadi
+    - family-names: Kyamakya
+      given-names: Kyandoghere
+  title: "Risk-Aware Dynamic Ensembling for Time-Series Forecasting under Concept Drift: A Frugal Adaptation Framework"
+  journal: "Procedia Computer Science"
+  volume: 280
+  start: 1260
+  end: 1265
+  year: 2026
+  doi: "10.1016/j.procs.2026.04.168"
+  url: "https://www.sciencedirect.com/science/article/pii/S1877050926011816"

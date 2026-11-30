@@ -7,6 +7,7 @@ name = "sws-risk-gate"
 version = "0.1.0"
 description = "Two-expert risk-aware forecast gate"
 requires-python = ">=3.10"
+license = {file = "LICENSE"}
 dependencies = ["numpy>=1.23"]
 
 [tool.setuptools]
